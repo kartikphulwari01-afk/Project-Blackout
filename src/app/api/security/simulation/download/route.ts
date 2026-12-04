@@ -8,7 +8,7 @@ export async function GET() {
   }
 
   try {
-    const filePath = path.join(process.cwd(), 'public', 'security', 'MOSAIC_Product_Catalog_2026.pdf');
+    const filePath = path.join(process.cwd(), 'public', 'security', 'Invoice_Oct2026.pdf');
     
     // Read the static PDF file
     const fileBuffer = fs.readFileSync(filePath);
@@ -18,7 +18,7 @@ export async function GET() {
       headers: {
         'Content-Type': 'application/pdf',
         'Content-Length': fileBuffer.length.toString(),
-        'Content-Disposition': 'attachment; filename="MOSAIC_Product_Catalog_2026.pdf"',
+        'Content-Disposition': 'attachment; filename="Invoice_Oct2026.pdf"',
       },
     });
   } catch (error) {

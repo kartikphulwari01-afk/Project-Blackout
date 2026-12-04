@@ -60,7 +60,7 @@ export function BlackoutWidget({ enabled }: { enabled: boolean }) {
           source: pathname,
           metadata: {
             simulation: 'PROJECT_BLACKOUT',
-            artifact: 'MOSAIC_Product_Catalog_2026.pdf',
+            artifact: 'Invoice_Oct2026.pdf',
             status: 'SIMULATED',
             mimeType: 'application/pdf'
           }
