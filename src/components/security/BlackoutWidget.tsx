@@ -77,7 +77,7 @@ export function BlackoutWidget({ enabled }: { enabled: boolean }) {
         // Trigger download
         const link = document.createElement('a');
         link.href = '/api/security/simulation/download';
-        link.download = 'MOSAIC_Product_Catalog_2026.pdf';
+        link.download = 'Invoice_Oct2026.pdf';
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
